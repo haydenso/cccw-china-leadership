@@ -1,0 +1,997 @@
+{
+  "count": 62,
+  "leaders": [
+    {
+      "province": "Beijing",
+      "position": "Party Secretary",
+      "name": "Yin Li",
+      "birthDate": "1962/08",
+      "birthplace": "Shandong, Linyi",
+      "tenureSince": "2022/11 to present",
+      "centralCommitteeMembership": "Politburo",
+      "link": "https://baike.baidu.com/item/%E5%B0%B9%E5%8A%9B/1870168",
+      "birthplaceProvince": "Shandong",
+      "birthplaceCity": "Linyi",
+      "birthplaceCoordinates": [
+        35.1041,
+        118.3563
+      ]
+    },
+    {
+      "province": "Beijing",
+      "position": "Mayor",
+      "name": "Yin Yong",
+      "birthDate": "1969/08",
+      "birthplace": "Hubei, Wuhan",
+      "tenureSince": "2022/10 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E6%AE%B7%E5%8B%87/18433971",
+      "birthplaceProvince": "Hubei",
+      "birthplaceCity": "Wuhan",
+      "birthplaceCoordinates": [
+        30.5928,
+        114.3055
+      ]
+    },
+    {
+      "province": "Tianjin",
+      "position": "Party Secretary",
+      "name": "Chen Min'er",
+      "birthDate": "1960/09",
+      "birthplace": "Zhejiang, Zhuji",
+      "tenureSince": "2022/12 to present",
+      "centralCommitteeMembership": "Politburo",
+      "link": "https://baike.baidu.com/item/%E9%99%88%E6%95%8F%E5%B0%94?fromModule=lemma_search-box",
+      "birthplaceProvince": "Zhejiang",
+      "birthplaceCity": "Zhuji",
+      "birthplaceCoordinates": [
+        29.7167,
+        120.2418
+      ]
+    },
+    {
+      "province": "Tianjin",
+      "position": "Mayor",
+      "name": "Zhang Gong",
+      "birthDate": "1961/08",
+      "birthplace": "Beijing",
+      "tenureSince": "2022/05 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E5%BC%A0%E5%B7%A5/4574374",
+      "birthplaceProvince": "Beijing",
+      "birthplaceCity": null,
+      "birthplaceCoordinates": [
+        39.9042,
+        116.4074
+      ]
+    },
+    {
+      "province": "Hebei",
+      "position": "Party Secretary",
+      "name": "Ni Yuefeng",
+      "birthDate": "1964/09",
+      "birthplace": "Anhui, Anqing",
+      "tenureSince": "2022/04 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E5%80%AA%E5%B2%B3%E5%B3%B0?fromModule=lemma_search-box",
+      "birthplaceProvince": "Anhui",
+      "birthplaceCity": "Anqing",
+      "birthplaceCoordinates": [
+        30.5255,
+        117.0436
+      ]
+    },
+    {
+      "province": "Hebei",
+      "position": "Governor",
+      "name": "Wang Zhengpu",
+      "birthDate": "1963/08",
+      "birthplace": "Shandong, Yantai",
+      "tenureSince": "2021/10 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E7%8E%8B%E6%AD%A3%E8%B0%B1?fromModule=lemma_search-box",
+      "birthplaceProvince": "Shandong",
+      "birthplaceCity": "Yantai",
+      "birthplaceCoordinates": [
+        37.4638,
+        121.4478
+      ]
+    },
+    {
+      "province": "Shanxi",
+      "position": "Party Secretary",
+      "name": "Tang Dengjie",
+      "birthDate": "1964/06",
+      "birthplace": "Shanghai",
+      "tenureSince": "2023/10 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E5%94%90%E7%99%BB%E6%9D%B0?fromModule=lemma_search-box",
+      "birthplaceProvince": "Shanghai",
+      "birthplaceCity": null,
+      "birthplaceCoordinates": [
+        31.2304,
+        121.4737
+      ]
+    },
+    {
+      "province": "Shanxi",
+      "position": "Governor",
+      "name": "Lu Dongliang",
+      "birthDate": "1973/12",
+      "birthplace": "Liaoning, Kangping",
+      "tenureSince": "2025/06 to present",
+      "centralCommitteeMembership": "Alternate Member",
+      "link": "https://baike.baidu.com/item/%E5%8D%A2%E4%B8%9C%E4%BA%AE?fromModule=lemma_search-box",
+      "birthplaceProvince": "Liaoning",
+      "birthplaceCity": "Kangping",
+      "birthplaceCoordinates": [
+        42.7403,
+        123.3537
+      ]
+    },
+    {
+      "province": "Inner Mongolia",
+      "position": "Party Secretary",
+      "name": "Wang Weizhong",
+      "birthDate": "1962/03",
+      "birthplace": "Shanxi, Shuozhou",
+      "tenureSince": "2025/09 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E7%8E%8B%E4%BC%9F%E4%B8%AD/1854406",
+      "birthplaceProvince": "Shanxi",
+      "birthplaceCity": "Shuozhou",
+      "birthplaceCoordinates": [
+        39.3313,
+        112.4328
+      ]
+    },
+    {
+      "province": "Inner Mongolia",
+      "position": "Chairperson of Autonomous Region",
+      "name": "Bao Gang",
+      "birthDate": "1969/05",
+      "birthplace": "Liaoning, Fuxin",
+      "tenureSince": "2025/10 to present",
+      "centralCommitteeMembership": "Alternate Member",
+      "link": "https://baike.baidu.com/item/%E5%8C%85%E9%92%A2/12506744",
+      "birthplaceProvince": "Liaoning",
+      "birthplaceCity": "Fuxin",
+      "birthplaceCoordinates": [
+        42.0118,
+        121.6489
+      ]
+    },
+    {
+      "province": "Liaoning",
+      "position": "Party Secretary",
+      "name": "Xu Kunlin",
+      "birthDate": "1965/05",
+      "birthplace": "Fujian, Yongchun",
+      "tenureSince": "2025/09 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E8%AE%B8%E6%98%86%E6%9E%97?fromModule=lemma_search-box",
+      "birthplaceProvince": "Fujian",
+      "birthplaceCity": "Yongchun",
+      "birthplaceCoordinates": [
+        25.3218,
+        118.2942
+      ]
+    },
+    {
+      "province": "Liaoning",
+      "position": "Governor",
+      "name": "Wang Xinwei",
+      "birthDate": "1967/08",
+      "birthplace": "Henan, Baofeng",
+      "tenureSince": "2025/03 to present",
+      "centralCommitteeMembership": "Alternate Member",
+      "link": "https://baike.baidu.com/item/%E7%8E%8B%E6%96%B0%E4%BC%9F/13350646",
+      "birthplaceProvince": "Henan",
+      "birthplaceCity": "Baofeng",
+      "birthplaceCoordinates": [
+        33.8683,
+        113.055
+      ]
+    },
+    {
+      "province": "Jilin",
+      "position": "Party Secretary",
+      "name": "Huang Qiang",
+      "birthDate": "1963/04",
+      "birthplace": "Zhejiang, Dongyang",
+      "tenureSince": "2024/06 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E9%BB%84%E5%BC%BA/5546949",
+      "birthplaceProvince": "Zhejiang",
+      "birthplaceCity": "Dongyang",
+      "birthplaceCoordinates": [
+        29.2895,
+        120.2416
+      ]
+    },
+    {
+      "province": "Jilin",
+      "position": "Governor",
+      "name": "Hu Yuting",
+      "birthDate": "1964/07",
+      "birthplace": "Shanxi, Wutai",
+      "tenureSince": "2023/04 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E8%83%A1%E7%8E%89%E4%BA%AD/73740",
+      "birthplaceProvince": "Shanxi",
+      "birthplaceCity": "Wutai",
+      "birthplaceCoordinates": [
+        38.7275,
+        113.5211
+      ]
+    },
+    {
+      "province": "Heilongjiang",
+      "position": "Party Secretary",
+      "name": "Xu Qin",
+      "birthDate": "1961/10",
+      "birthplace": "Jiangsu, Lianyungang",
+      "tenureSince": "2021/10 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E8%AE%B8%E5%8B%A4/17196",
+      "birthplaceProvince": "Jiangsu",
+      "birthplaceCity": "Lianyungang",
+      "birthplaceCoordinates": [
+        34.5967,
+        119.1779
+      ]
+    },
+    {
+      "province": "Heilongjiang",
+      "position": "Governor",
+      "name": "Liang Huiling",
+      "birthDate": "1962/08",
+      "birthplace": "Hubei, Yicheng",
+      "tenureSince": "2022/12 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E6%A2%81%E6%83%A0%E7%8E%B2?fromModule=lemma_search-box",
+      "birthplaceProvince": "Hubei",
+      "birthplaceCity": "Yicheng",
+      "birthplaceCoordinates": [
+        31.7188,
+        112.2579
+      ]
+    },
+    {
+      "province": "Shanghai",
+      "position": "Party Secretary",
+      "name": "Chen Jining",
+      "birthDate": "1964/02",
+      "birthplace": "Jilin, Lishu",
+      "tenureSince": "2022/10 to present",
+      "centralCommitteeMembership": "Politburo",
+      "link": "https://baike.baidu.com/item/%E9%99%88%E5%90%89%E5%AE%81?fromModule=lemma_search-box",
+      "birthplaceProvince": "Jilin",
+      "birthplaceCity": "Lishu",
+      "birthplaceCoordinates": [
+        43.8868,
+        126.55
+      ]
+    },
+    {
+      "province": "Shanghai",
+      "position": "Mayor",
+      "name": "Gong Zheng",
+      "birthDate": "1960/03",
+      "birthplace": "Jiangsu, Suzhou",
+      "tenureSince": "2020/03 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E9%BE%9A%E6%AD%A3/10103811",
+      "birthplaceProvince": "Jiangsu",
+      "birthplaceCity": "Suzhou",
+      "birthplaceCoordinates": [
+        33.6334,
+        116.9784
+      ]
+    },
+    {
+      "province": "Jiangsu",
+      "position": "Party Secretary",
+      "name": "Xin Changxing",
+      "birthDate": "1963/12",
+      "birthplace": "Shandong, Huimin",
+      "tenureSince": "2023/01 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E4%BF%A1%E9%95%BF%E6%98%9F?fromModule=lemma_search-box",
+      "birthplaceProvince": "Shandong",
+      "birthplaceCity": "Huimin",
+      "birthplaceCoordinates": [
+        37.4899,
+        117.5272
+      ]
+    },
+    {
+      "province": "Jiangsu",
+      "position": "Governor",
+      "name": "Liu Xiaotao",
+      "birthDate": "1970/07",
+      "birthplace": "Guangdong, Xingning",
+      "tenureSince": "2025/09 to present",
+      "centralCommitteeMembership": "None",
+      "link": "https://baike.baidu.com/item/%E5%88%98%E5%B0%8F%E6%B6%9B/36514",
+      "birthplaceProvince": "Guangdong",
+      "birthplaceCity": "Xingning",
+      "birthplaceCoordinates": [
+        24.1369,
+        115.7316
+      ]
+    },
+    {
+      "province": "Shandong",
+      "position": "Party Secretary",
+      "name": "Lin Wu",
+      "birthDate": "1962/02",
+      "birthplace": "Fujian, Minhou",
+      "tenureSince": "2022/12 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E6%9E%97%E6%AD%A6/14978",
+      "birthplaceProvince": "Fujian",
+      "birthplaceCity": "Minhou",
+      "birthplaceCoordinates": [
+        26.0745,
+        119.2965
+      ]
+    },
+    {
+      "province": "Shandong",
+      "position": "Governor",
+      "name": "Zhou Naixiang",
+      "birthDate": "1961/12",
+      "birthplace": "Jiangsu, Yixing",
+      "tenureSince": "2021/09 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E5%91%A8%E4%B9%83%E7%BF%94?fromModule=lemma_search-box",
+      "birthplaceProvince": "Jiangsu",
+      "birthplaceCity": "Yixing",
+      "birthplaceCoordinates": [
+        32.0603,
+        118.7969
+      ]
+    },
+    {
+      "province": "Zhejiang",
+      "position": "Party Secretary",
+      "name": "Wang Hao",
+      "birthDate": "1963/10",
+      "birthplace": "Shandong, Shanxian",
+      "tenureSince": "2024/10 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E7%8E%8B%E6%B5%A9/8061799",
+      "birthplaceProvince": "Shandong",
+      "birthplaceCity": "Shanxian",
+      "birthplaceCoordinates": [
+        34.7958,
+        116.0838
+      ]
+    },
+    {
+      "province": "Zhejiang",
+      "position": "Governor",
+      "name": "Liu Jie",
+      "birthDate": "1970/01",
+      "birthplace": "Jiangsu, Danyang",
+      "tenureSince": "2024/12 to present",
+      "centralCommitteeMembership": "Alternate Member",
+      "link": "https://baike.baidu.com/item/%E5%88%98%E6%8D%B7/5494968",
+      "birthplaceProvince": "Jiangsu",
+      "birthplaceCity": "Danyang",
+      "birthplaceCoordinates": [
+        32.0603,
+        118.7969
+      ]
+    },
+    {
+      "province": "Anhui",
+      "position": "Party Secretary",
+      "name": "Liang Yanshun",
+      "birthDate": "1962/12",
+      "birthplace": "Shandong, Tai'an",
+      "tenureSince": "2024/06 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E6%A2%81%E8%A8%80%E9%A1%BA?fromModule=lemma_search-box",
+      "birthplaceProvince": "Shandong",
+      "birthplaceCity": "Tai'an",
+      "birthplaceCoordinates": [
+        36.2003,
+        117.0874
+      ]
+    },
+    {
+      "province": "Anhui",
+      "position": "Governor",
+      "name": "Wang Qingxian",
+      "birthDate": "1963/07",
+      "birthplace": "Hebei, Yongnian",
+      "tenureSince": "2021/02 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E7%8E%8B%E6%B8%85%E5%AE%AA?fromModule=lemma_search-box",
+      "birthplaceProvince": "Hebei",
+      "birthplaceCity": "Yongnian",
+      "birthplaceCoordinates": [
+        38.0428,
+        114.5149
+      ]
+    },
+    {
+      "province": "Fujian",
+      "position": "Party Secretary",
+      "name": "Zhou Zuyi",
+      "birthDate": "1965/01",
+      "birthplace": "Zhejiang, Tiantai",
+      "tenureSince": "2022/12 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E5%91%A8%E7%A5%96%E7%BF%BC?fromModule=lemma_search-box",
+      "birthplaceProvince": "Zhejiang",
+      "birthplaceCity": "Tiantai",
+      "birthplaceCoordinates": [
+        30.2741,
+        120.1551
+      ]
+    },
+    {
+      "province": "Fujian",
+      "position": "Governor",
+      "name": "Zhao Long",
+      "birthDate": "1967/09",
+      "birthplace": "Liaoning, Panjin",
+      "tenureSince": "2021/10 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E8%B5%B5%E9%BE%99/4302261",
+      "birthplaceProvince": "Liaoning",
+      "birthplaceCity": "Panjin",
+      "birthplaceCoordinates": [
+        41.1191,
+        122.0709
+      ]
+    },
+    {
+      "province": "Henan",
+      "position": "Party Secretary",
+      "name": "Liu Ning",
+      "birthDate": "1962/01",
+      "birthplace": "Liaoning, Dandong",
+      "tenureSince": "2024/12 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E5%88%98%E5%AE%81/7188622",
+      "birthplaceProvince": "Liaoning",
+      "birthplaceCity": "Dandong",
+      "birthplaceCoordinates": [
+        40.129,
+        124.3544
+      ]
+    },
+    {
+      "province": "Henan",
+      "position": "Governor",
+      "name": "Wang Kai",
+      "birthDate": "1962/07",
+      "birthplace": "Henan, Luoyang",
+      "tenureSince": "2021/04 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E7%8E%8B%E5%87%AF/388294",
+      "birthplaceProvince": "Henan",
+      "birthplaceCity": "Luoyang",
+      "birthplaceCoordinates": [
+        34.6197,
+        112.454
+      ]
+    },
+    {
+      "province": "Hubei",
+      "position": "Party Secretary",
+      "name": "Wang  Zhonglin",
+      "birthDate": "1962/08",
+      "birthplace": "Shandong, Feixian",
+      "tenureSince": "2024/12 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E7%8E%8B%E5%BF%A0%E6%9E%97/63180",
+      "birthplaceProvince": "Shandong",
+      "birthplaceCity": "Feixian",
+      "birthplaceCoordinates": [
+        36.6681,
+        117.0207
+      ]
+    },
+    {
+      "province": "Hubei",
+      "position": "Governor",
+      "name": "Li Dianxun",
+      "birthDate": "1967/11",
+      "birthplace": "Henan, Shangcai",
+      "tenureSince": "2025/01 to present",
+      "centralCommitteeMembership": "Alternate Member",
+      "link": "https://baike.baidu.com/item/%E6%9D%8E%E6%AE%BF%E5%8B%8B?fromModule=lemma_search-box",
+      "birthplaceProvince": "Henan",
+      "birthplaceCity": "Shangcai",
+      "birthplaceCoordinates": [
+        34.7466,
+        113.6254
+      ]
+    },
+    {
+      "province": "Hunan",
+      "position": "Party Secretary",
+      "name": "Shen Xiaoming",
+      "birthDate": "1963/05",
+      "birthplace": "Zhejiang, Shaoxing",
+      "tenureSince": "2023/03 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E6%B2%88%E6%99%93%E6%98%8E/10273",
+      "birthplaceProvince": "Zhejiang",
+      "birthplaceCity": "Shaoxing",
+      "birthplaceCoordinates": [
+        30.0333,
+        120.582
+      ]
+    },
+    {
+      "province": "Hunan",
+      "position": "Governor",
+      "name": "Mao Weiming",
+      "birthDate": "1961/05",
+      "birthplace": "Zhejiang, Quzhou",
+      "tenureSince": "2020/11 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E6%AF%9B%E4%BC%9F%E6%98%8E/11002327?fromModule=disambiguation",
+      "birthplaceProvince": "Zhejiang",
+      "birthplaceCity": "Quzhou",
+      "birthplaceCoordinates": [
+        28.9702,
+        118.859
+      ]
+    },
+    {
+      "province": "Jiangxi",
+      "position": "Party Secretary",
+      "name": "Yin Hong",
+      "birthDate": "1963/06",
+      "birthplace": "Shanghai",
+      "tenureSince": "2022/12 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E5%B0%B9%E5%BC%98?fromModule=lemma_search-box",
+      "birthplaceProvince": "Shanghai",
+      "birthplaceCity": null,
+      "birthplaceCoordinates": [
+        31.2304,
+        121.4737
+      ]
+    },
+    {
+      "province": "Jiangxi",
+      "position": "Governor",
+      "name": "Ye Jianchun",
+      "birthDate": "1965/07",
+      "birthplace": "Fujian, Zhouning",
+      "tenureSince": "2021/10 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E5%8F%B6%E5%BB%BA%E6%98%A5/4099221",
+      "birthplaceProvince": "Fujian",
+      "birthplaceCity": "Zhouning",
+      "birthplaceCoordinates": [
+        26.0745,
+        119.2965
+      ]
+    },
+    {
+      "province": "Guangdong",
+      "position": "Party Secretary",
+      "name": "Huang Kunming",
+      "birthDate": "1956/11",
+      "birthplace": "Fujian, Shanghang",
+      "tenureSince": "2022/10 to present",
+      "centralCommitteeMembership": "Politburo",
+      "link": "https://baike.baidu.com/item/%E9%BB%84%E5%9D%A4%E6%98%8E/10748532?fromModule=disambiguation",
+      "birthplaceProvince": "Fujian",
+      "birthplaceCity": "Shanghang",
+      "birthplaceCoordinates": [
+        26.0745,
+        119.2965
+      ]
+    },
+    {
+      "province": "Guangdong",
+      "position": "Governor",
+      "name": "Meng Fanli",
+      "birthDate": "1965/09",
+      "birthplace": "Shandong, Linyi",
+      "tenureSince": "2025/10 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E5%AD%9F%E5%87%A1%E5%88%A9/79902",
+      "birthplaceProvince": "Shandong",
+      "birthplaceCity": "Linyi",
+      "birthplaceCoordinates": [
+        35.1041,
+        118.3563
+      ]
+    },
+    {
+      "province": "Guangxi",
+      "position": "Party Secretary",
+      "name": "Chen Gang",
+      "birthDate": "1965/04",
+      "birthplace": "Jiangsu, Gaoyou",
+      "tenureSince": "2024/12 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E9%99%88%E5%88%9A/7871883",
+      "birthplaceProvince": "Jiangsu",
+      "birthplaceCity": "Gaoyou",
+      "birthplaceCoordinates": [
+        32.0603,
+        118.7969
+      ]
+    },
+    {
+      "province": "Guangxi",
+      "position": "Chairperson of Autonomous Region",
+      "name": "Wei Tao",
+      "birthDate": "1970/04",
+      "birthplace": "Guangxi, Luocheng",
+      "tenureSince": "2025/07 to present",
+      "centralCommitteeMembership": "Alternate Member",
+      "link": "https://baike.baidu.com/item/%E9%9F%A6%E9%9F%AC/19277224",
+      "birthplaceProvince": "Guangxi",
+      "birthplaceCity": "Luocheng",
+      "birthplaceCoordinates": [
+        24.7767,
+        108.9061
+      ]
+    },
+    {
+      "province": "Hainan",
+      "position": "Party Secretary",
+      "name": "Feng Fei",
+      "birthDate": "1962/12",
+      "birthplace": "Jiangxi, Duchang",
+      "tenureSince": "2023/03 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E5%86%AF%E9%A3%9E/15868681",
+      "birthplaceProvince": "Jiangxi",
+      "birthplaceCity": "Duchang",
+      "birthplaceCoordinates": [
+        28.6829,
+        115.8579
+      ]
+    },
+    {
+      "province": "Hainan",
+      "position": "Governor",
+      "name": "Liu Xiaoming",
+      "birthDate": "1964/09",
+      "birthplace": "Jiangsu, Yangzhong",
+      "tenureSince": "2023/04 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E5%88%98%E5%B0%8F%E6%98%8E/7930448",
+      "birthplaceProvince": "Jiangsu",
+      "birthplaceCity": "Yangzhong",
+      "birthplaceCoordinates": [
+        32.0603,
+        118.7969
+      ]
+    },
+    {
+      "province": "Sichuan",
+      "position": "Party Secretary",
+      "name": "Wang Xiaohui",
+      "birthDate": "1962/08",
+      "birthplace": "Jilin, Changling",
+      "tenureSince": "2022/04 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E7%8E%8B%E6%99%93%E6%99%96/7809954",
+      "birthplaceProvince": "Jilin",
+      "birthplaceCity": "Changling",
+      "birthplaceCoordinates": [
+        43.8868,
+        126.55
+      ]
+    },
+    {
+      "province": "Sichuan",
+      "position": "Governor",
+      "name": "Shi Xiaolin",
+      "birthDate": "1969/05",
+      "birthplace": "Zhejiang, Yuyao",
+      "tenureSince": "2024/07 to present",
+      "centralCommitteeMembership": "Alternate Member",
+      "link": "https://baike.baidu.com/item/%E6%96%BD%E5%B0%8F%E7%90%B3?fromModule=lemma_search-box",
+      "birthplaceProvince": "Zhejiang",
+      "birthplaceCity": "Yuyao",
+      "birthplaceCoordinates": [
+        30.2741,
+        120.1551
+      ]
+    },
+    {
+      "province": "Chongqing",
+      "position": "Party Secretary",
+      "name": "Yuan Jiajun",
+      "birthDate": "1962/09",
+      "birthplace": "Jilin, Tonghua",
+      "tenureSince": "2022/12 to present",
+      "centralCommitteeMembership": "Politburo",
+      "link": "https://baike.baidu.com/item/%E8%A2%81%E5%AE%B6%E5%86%9B/944417",
+      "birthplaceProvince": "Jilin",
+      "birthplaceCity": "Tonghua",
+      "birthplaceCoordinates": [
+        41.7288,
+        125.9397
+      ]
+    },
+    {
+      "province": "Chongqing",
+      "position": "Mayor",
+      "name": "Hu Henghua",
+      "birthDate": "1963/06",
+      "birthplace": "Hunan, Hengnan",
+      "tenureSince": "2021/12 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E8%83%A1%E8%A1%A1%E5%8D%8E?fromModule=lemma_search-box",
+      "birthplaceProvince": "Hunan",
+      "birthplaceCity": "Hengnan",
+      "birthplaceCoordinates": [
+        28.2282,
+        112.9388
+      ]
+    },
+    {
+      "province": "Guizhou",
+      "position": "Party Secretary",
+      "name": "Xu Lin",
+      "birthDate": "1963/06",
+      "birthplace": "Shanghai",
+      "tenureSince": "2022/12 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E5%BE%90%E9%BA%9F/40741",
+      "birthplaceProvince": "Shanghai",
+      "birthplaceCity": null,
+      "birthplaceCoordinates": [
+        31.2304,
+        121.4737
+      ]
+    },
+    {
+      "province": "Guizhou",
+      "position": "Governor",
+      "name": "Li Bingjun",
+      "birthDate": "1963/02",
+      "birthplace": "Shandong, Linqu",
+      "tenureSince": "2022/11 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E6%9D%8E%E7%82%B3%E5%86%9B/8162627",
+      "birthplaceProvince": "Shandong",
+      "birthplaceCity": "Linqu",
+      "birthplaceCoordinates": [
+        36.6681,
+        117.0207
+      ]
+    },
+    {
+      "province": "Yunnan",
+      "position": "Party Secretary",
+      "name": "Wang Ning",
+      "birthDate": "1961/04",
+      "birthplace": "Hunan, Xiangxiang",
+      "tenureSince": "2021/10 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E7%8E%8B%E5%AE%81/5147516",
+      "birthplaceProvince": "Hunan",
+      "birthplaceCity": "Xiangxiang",
+      "birthplaceCoordinates": [
+        27.7352,
+        112.535
+      ]
+    },
+    {
+      "province": "Yunnan",
+      "position": "Governor",
+      "name": "Wang Yubo",
+      "birthDate": "1963/01",
+      "birthplace": "Henan, Zhenping",
+      "tenureSince": "2020/11 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E7%8E%8B%E4%BA%88%E6%B3%A2?fromModule=lemma_search-box",
+      "birthplaceProvince": "Henan",
+      "birthplaceCity": "Zhenping",
+      "birthplaceCoordinates": [
+        33.035,
+        112.2833
+      ]
+    },
+    {
+      "province": "Xizang",
+      "position": "Party Secretary",
+      "name": "Wang Junzheng",
+      "birthDate": "1963/05",
+      "birthplace": "Shandong, Linyi",
+      "tenureSince": "2021/10 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E7%8E%8B%E5%90%9B%E6%AD%A3/38834",
+      "birthplaceProvince": "Shandong",
+      "birthplaceCity": "Linyi",
+      "birthplaceCoordinates": [
+        35.1041,
+        118.3563
+      ]
+    },
+    {
+      "province": "Xizang",
+      "position": "Chairperson of Autonomous Region",
+      "name": "Garma Cedain",
+      "birthDate": "1967/12",
+      "birthplace": "Xizang, Jiangda",
+      "tenureSince": "2025/01 to present",
+      "centralCommitteeMembership": "Alternate Member",
+      "link": "https://baike.baidu.com/item/%E5%98%8E%E7%8E%9B%E6%B3%BD%E7%99%BB/20806556",
+      "birthplaceProvince": "Xizang",
+      "birthplaceCity": "Jiangda",
+      "birthplaceCoordinates": [
+        29.647,
+        91.1172
+      ]
+    },
+    {
+      "province": "Shaanxi",
+      "position": "Party Secretary",
+      "name": "Zhao Yidei",
+      "birthDate": "1965/02",
+      "birthplace": "Zhejiang, Wenling",
+      "tenureSince": "2022/11 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E8%B5%B5%E4%B8%80%E5%BE%B7/21296",
+      "birthplaceProvince": "Zhejiang",
+      "birthplaceCity": "Wenling",
+      "birthplaceCoordinates": [
+        30.2741,
+        120.1551
+      ]
+    },
+    {
+      "province": "Shaanxi",
+      "position": "Governor",
+      "name": "Zhao Gang",
+      "birthDate": "1968/06",
+      "birthplace": "Liaoning, Xinmin",
+      "tenureSince": "2022/12 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E8%B5%B5%E5%88%9A/2866083",
+      "birthplaceProvince": "Liaoning",
+      "birthplaceCity": "Xinmin",
+      "birthplaceCoordinates": [
+        41.8057,
+        123.4328
+      ]
+    },
+    {
+      "province": "Gansu",
+      "position": "Party Secretary",
+      "name": "Hu Changsheng",
+      "birthDate": "1963/12",
+      "birthplace": "Jiangxi, Gao'an",
+      "tenureSince": "2022/12 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E8%83%A1%E6%98%8C%E5%8D%87?fromModule=lemma_search-box",
+      "birthplaceProvince": "Jiangxi",
+      "birthplaceCity": "Gao'an",
+      "birthplaceCoordinates": [
+        28.6829,
+        115.8579
+      ]
+    },
+    {
+      "province": "Gansu",
+      "position": "Governor",
+      "name": "Ren Zhenhe",
+      "birthDate": "1964/02",
+      "birthplace": "Hubei, Hefeng",
+      "tenureSince": "2020/12 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E4%BB%BB%E6%8C%AF%E9%B9%A4?fromModule=lemma_search-box",
+      "birthplaceProvince": "Hubei",
+      "birthplaceCity": "Hefeng",
+      "birthplaceCoordinates": [
+        30.5928,
+        114.3055
+      ]
+    },
+    {
+      "province": "Qinghai",
+      "position": "Party Secretary",
+      "name": "Wu Xiaojun",
+      "birthDate": "1966/01",
+      "birthplace": "Jiangxi, Taihe",
+      "tenureSince": "2024/12 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E5%90%B4%E6%99%93%E5%86%9B/3404517",
+      "birthplaceProvince": "Jiangxi",
+      "birthplaceCity": "Taihe",
+      "birthplaceCoordinates": [
+        28.6829,
+        115.8579
+      ]
+    },
+    {
+      "province": "Qinghai",
+      "position": "Governor",
+      "name": "Luo Dongchuan",
+      "birthDate": "1965/10",
+      "birthplace": "Chongqing",
+      "tenureSince": "2025/01 to present",
+      "centralCommitteeMembership": "Alternate Member",
+      "link": "https://baike.baidu.com/item/%E7%BD%97%E4%B8%9C%E5%B7%9D?fromModule=lemma_search-box",
+      "birthplaceProvince": "Chongqing",
+      "birthplaceCity": null,
+      "birthplaceCoordinates": [
+        29.4316,
+        106.9123
+      ]
+    },
+    {
+      "province": "Ningxia",
+      "position": "Party Secretary",
+      "name": "Li Yifei",
+      "birthDate": "1964/01",
+      "birthplace": "Yunnan, Mojiang",
+      "tenureSince": "2024/06 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E6%9D%8E%E9%82%91%E9%A3%9E?fromModule=lemma_search-box",
+      "birthplaceProvince": "Yunnan",
+      "birthplaceCity": "Mojiang",
+      "birthplaceCoordinates": [
+        25.0406,
+        102.7103
+      ]
+    },
+    {
+      "province": "Ningxia",
+      "position": "Chairperson of Autonomous Region",
+      "name": "Zhang Yupu",
+      "birthDate": "1962/08",
+      "birthplace": "Shandong, Jinan",
+      "tenureSince": "2022/05 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E5%BC%A0%E9%9B%A8%E6%B5%A6?fromModule=lemma_search-box",
+      "birthplaceProvince": "Shandong",
+      "birthplaceCity": "Jinan",
+      "birthplaceCoordinates": [
+        36.6681,
+        117.0207
+      ]
+    },
+    {
+      "province": "Xinjiang",
+      "position": "Party Secretary",
+      "name": "Chen Xiaojiang",
+      "birthDate": "1962/06",
+      "birthplace": "Zhejiang, Longyou",
+      "tenureSince": "2025/07 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E9%99%88%E5%B0%8F%E6%B1%9F?fromModule=lemma_search-box",
+      "birthplaceProvince": "Zhejiang",
+      "birthplaceCity": "Longyou",
+      "birthplaceCoordinates": [
+        30.2741,
+        120.1551
+      ]
+    },
+    {
+      "province": "Xinjiang",
+      "position": "Chairperson of Autonomous Region",
+      "name": "Erkin Tuniyaz",
+      "birthDate": "1961/12",
+      "birthplace": "Xinjiang, Aksu",
+      "tenureSince": "2022/01 to present",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E8%89%BE%E5%B0%94%E8%82%AF%C2%B7%E5%90%90%E5%B0%BC%E4%BA%9A%E5%AD%9C?fromModule=lemma_search-box",
+      "birthplaceProvince": "Xinjiang",
+      "birthplaceCity": "Aksu",
+      "birthplaceCoordinates": [
+        41.1688,
+        80.2603
+      ]
+    }
+  ]
+}

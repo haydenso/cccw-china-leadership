@@ -1,26 +1,83 @@
-@import "tailwindcss";
+@import "tailwindcss/theme";
+@import "tailwindcss/preflight";
+@import "tailwindcss/utilities";
+
+@import "leaflet/dist/leaflet.css";
+@import "leaflet.markercluster/dist/MarkerCluster.css";
+@import "leaflet.markercluster/dist/MarkerCluster.Default.css";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg: #f6f0e3; /* warm beige */
+  --paper: #fbf6ea;
+  --ink: #2a1a16;
+  --muted: rgba(42, 26, 22, 0.65);
+  --border: rgba(42, 26, 22, 0.14);
+  --red: #c62828;
+  --red2: #e24c3b;
+  --shadow: 0 18px 40px rgba(42, 26, 22, 0.14);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: var(--bg);
+  --color-foreground: var(--ink);
+  --font-sans: var(--font-eb-garamond);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html,
+body {
+  height: 100%;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-eb-garamond);
+}
+
+/* Popup styling to match the red/beige theme */
+.leaflet-popup-content-wrapper {
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--paper);
+  box-shadow: var(--shadow);
+}
+
+.leaflet-popup-tip {
+  background: var(--paper);
+}
+
+.elite-popup {
+  min-width: 220px;
+  color: var(--ink);
+}
+
+.elite-popup__name {
+  font-weight: 650;
+  font-size: 16px;
+  line-height: 1.15;
+}
+
+.elite-popup__meta {
+  margin-top: 2px;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.elite-popup__row {
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.elite-popup__label {
+  font-weight: 650;
+}
+
+/* Leaflet tweaks */
+.leaflet-container {
+  background: var(--bg);
+}
+
+.leaflet-control-attribution {
+  display: none;
 }

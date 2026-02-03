@@ -1,0 +1,549 @@
+{
+  "count": 34,
+  "members": [
+    {
+      "position": "Premier",
+      "name": "Li Qiang",
+      "birthDate": "1959/07",
+      "birthplace": "Zhejiang, Rui'an",
+      "tenureSince": "2023/03 to present",
+      "previousPosition": "Party Secretary of Shanghai",
+      "centralCommitteeMembership": "PSC",
+      "link": "https://baike.baidu.com/item/%E6%9D%8E%E5%BC%BA/10810185",
+      "birthplaceProvince": "Zhejiang",
+      "birthplaceCity": "Rui'an",
+      "birthplaceCoordinates": [
+        27.7795,
+        120.6558
+      ]
+    },
+    {
+      "position": "Executive Vice Premier",
+      "name": "Ding Xuexiang",
+      "birthDate": "1962/09",
+      "birthplace": "Jiangsu, Nantong",
+      "tenureSince": "2023/03 to present",
+      "previousPosition": "Director of the General Office of the Central Committee",
+      "centralCommitteeMembership": "PSC",
+      "link": "https://baike.baidu.com/item/%E4%B8%81%E8%96%9B%E7%A5%A5?fromModule=lemma_search-box",
+      "birthplaceProvince": "Jiangsu",
+      "birthplaceCity": "Nantong",
+      "birthplaceCoordinates": [
+        31.9809,
+        120.8944
+      ]
+    },
+    {
+      "position": "Vice Premier",
+      "name": "He Lifeng",
+      "birthDate": "1955/02",
+      "birthplace": "Fujian, Longyan",
+      "tenureSince": "2023/03 to present",
+      "previousPosition": "Chairperson of the National Development and Reform Commission",
+      "centralCommitteeMembership": "Politburo",
+      "link": "https://baike.baidu.com/item/%E4%BD%95%E7%AB%8B%E5%B3%B0/6450914?fromModule=disambiguation",
+      "birthplaceProvince": "Fujian",
+      "birthplaceCity": "Longyan",
+      "birthplaceCoordinates": [
+        25.0917,
+        117.0297
+      ]
+    },
+    {
+      "position": "Vice Premier",
+      "name": "Zhang Guoqing",
+      "birthDate": "1964/08",
+      "birthplace": "Henan, Luoshan",
+      "tenureSince": "2023/03 to present",
+      "previousPosition": "Party Secretary of Liaoning",
+      "centralCommitteeMembership": "Politburo",
+      "link": "https://baike.baidu.com/item/%E5%BC%A0%E5%9B%BD%E6%B8%85/31708",
+      "birthplaceProvince": "Henan",
+      "birthplaceCity": "Luoshan",
+      "birthplaceCoordinates": [
+        34.7466,
+        113.6254
+      ]
+    },
+    {
+      "position": "Vice Premier",
+      "name": "Liu Guozhong",
+      "birthDate": "1962/07",
+      "birthplace": "Heilongjiang, Wangkui",
+      "tenureSince": "2023/03 to present",
+      "previousPosition": "Party Secretary of Shaanxi",
+      "centralCommitteeMembership": "Politburo",
+      "link": "https://baike.baidu.com/item/%E5%88%98%E5%9B%BD%E4%B8%AD/19631",
+      "birthplaceProvince": "Heilongjiang",
+      "birthplaceCity": "Wangkui",
+      "birthplaceCoordinates": [
+        46.8325,
+        126.4777
+      ]
+    },
+    {
+      "position": "State Councilor Concurrently Minister of Public Security",
+      "name": "Wang Xiaohong",
+      "birthDate": "1957/07",
+      "birthplace": "Fujian, Fuzhou",
+      "tenureSince": "2023/03 to present",
+      "previousPosition": "Vice Minister of Public Security",
+      "centralCommitteeMembership": "Secretariat Member, Full Member",
+      "link": "https://baike.baidu.com/item/%E7%8E%8B%E5%B0%8F%E6%B4%AA/3951168",
+      "birthplaceProvince": "Fujian",
+      "birthplaceCity": "Fuzhou",
+      "birthplaceCoordinates": [
+        27.9838,
+        116.3583
+      ]
+    },
+    {
+      "position": "State Councilor Concurrently Secretary-General of the State Council",
+      "name": "Wu Zhenglong",
+      "birthDate": "1964/11",
+      "birthplace": "Jiangsu, Nanjing",
+      "tenureSince": "2023/03 to present",
+      "previousPosition": "Party Secretary of Jiangsu",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E5%90%B4%E6%94%BF%E9%9A%86/2192747?fromModule=disambiguation",
+      "birthplaceProvince": "Jiangsu",
+      "birthplaceCity": "Nanjing",
+      "birthplaceCoordinates": [
+        32.0603,
+        118.7969
+      ]
+    },
+    {
+      "position": "State Councilor",
+      "name": "Shen Yiqin",
+      "birthDate": "1959/12",
+      "birthplace": "Guizhou, Zhijin",
+      "tenureSince": "2023/03 to present",
+      "previousPosition": "Party Secretary of Guizhou",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E8%B0%8C%E8%B4%BB%E7%90%B4?fromModule=lemma_search-box",
+      "birthplaceProvince": "Guizhou",
+      "birthplaceCity": "Zhijin",
+      "birthplaceCoordinates": [
+        26.5678,
+        105.7672
+      ]
+    },
+    {
+      "position": "Minister of Foreign Affairs",
+      "name": "Wang Yi",
+      "birthDate": "1953/10",
+      "birthplace": "Beijing",
+      "tenureSince": "2023/07 to present",
+      "previousPosition": "Director of Central Foreign Affairs Commission",
+      "centralCommitteeMembership": "Politburo",
+      "link": "https://baike.baidu.com/item/%E7%8E%8B%E6%AF%85/2652548",
+      "birthplaceProvince": "Beijing",
+      "birthplaceCity": null,
+      "birthplaceCoordinates": [
+        39.9042,
+        116.4074
+      ]
+    },
+    {
+      "position": "Minister of National Defense",
+      "name": "Dong Jun",
+      "birthDate": "1961",
+      "birthplace": "Shandong, Yantai",
+      "tenureSince": "2023/12 to present",
+      "previousPosition": "Commander of the People's Liberation Army Navy",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E8%91%A3%E5%86%9B/63900974",
+      "birthplaceProvince": "Shandong",
+      "birthplaceCity": "Yantai",
+      "birthplaceCoordinates": [
+        37.4638,
+        121.4478
+      ]
+    },
+    {
+      "position": "Chairperson of the National Development and Reform Commission",
+      "name": "Zheng Shanjie",
+      "birthDate": "1961/11",
+      "birthplace": "Fujian, Zhangzhou",
+      "tenureSince": "2023/03 to present",
+      "previousPosition": "Party Secretary of Anhui",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E9%83%91%E6%A0%85%E6%B4%81?fromModule=lemma_search-box",
+      "birthplaceProvince": "Fujian",
+      "birthplaceCity": "Zhangzhou",
+      "birthplaceCoordinates": [
+        24.5093,
+        117.6472
+      ]
+    },
+    {
+      "position": "Minister of Education",
+      "name": "Huai Jinpeng",
+      "birthDate": "1962/12",
+      "birthplace": "Heilongjiang, Harbin",
+      "tenureSince": "2021/08 to present",
+      "previousPosition": "Vice Chairperson of the 9th National Committee of the China Association for Science and Technology",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E6%80%80%E8%BF%9B%E9%B9%8F?fromModule=lemma_search-box",
+      "birthplaceProvince": "Heilongjiang",
+      "birthplaceCity": "Harbin",
+      "birthplaceCoordinates": [
+        45.8038,
+        126.534
+      ]
+    },
+    {
+      "position": "Minister of Science and Technology",
+      "name": "Yin Hejun",
+      "birthDate": "1963/01",
+      "birthplace": "Shanxi, Gujiao",
+      "tenureSince": "2023/10 to present",
+      "previousPosition": "Vice President of the Chinese Academy of Sciences",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E9%98%B4%E5%92%8C%E4%BF%8A?fromModule=lemma_search-box",
+      "birthplaceProvince": "Shanxi",
+      "birthplaceCity": "Gujiao",
+      "birthplaceCoordinates": [
+        37.8706,
+        112.5489
+      ]
+    },
+    {
+      "position": "Minister of Industry and Information Technology",
+      "name": "Li Lecheng",
+      "birthDate": "1965/03",
+      "birthplace": "Hubei, Jianli",
+      "tenureSince": "2025/04 to present",
+      "previousPosition": "Governor of Liaoning",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E6%9D%8E%E4%B9%90%E6%88%90?fromModule=lemma_search-box",
+      "birthplaceProvince": "Hubei",
+      "birthplaceCity": "Jianli",
+      "birthplaceCoordinates": [
+        29.8066,
+        112.9046
+      ]
+    },
+    {
+      "position": "Chairperson of the State Ethnic Affairs Commission",
+      "name": "Chen Ruifeng",
+      "birthDate": "1966/05",
+      "birthplace": "Shandong, Qingdao",
+      "tenureSince": "2025/09 to present",
+      "previousPosition": "Director of the State Administration for Religious Affairs",
+      "centralCommitteeMembership": "Alternate Member",
+      "link": "https://baike.baidu.com/item/%E9%99%88%E7%91%9E%E5%B3%B0?fromModule=lemma_search-box",
+      "birthplaceProvince": "Shandong",
+      "birthplaceCity": "Qingdao",
+      "birthplaceCoordinates": [
+        36.0671,
+        120.3826
+      ]
+    },
+    {
+      "position": "Minister of Public Security",
+      "name": "Wang Xiaohong",
+      "birthDate": "1957/07",
+      "birthplace": "Fujian, Fuzhou",
+      "tenureSince": "2023/03 to present",
+      "previousPosition": "Vice Minister of Public Security",
+      "centralCommitteeMembership": "Secretariat Member, Full Member",
+      "link": "https://baike.baidu.com/item/%E7%8E%8B%E5%B0%8F%E6%B4%AA/3951168",
+      "birthplaceProvince": "Fujian",
+      "birthplaceCity": "Fuzhou",
+      "birthplaceCoordinates": [
+        27.9838,
+        116.3583
+      ]
+    },
+    {
+      "position": "Minister of State Security",
+      "name": "Chen Yixin",
+      "birthDate": "1959/09",
+      "birthplace": "Zhejiang, Taishun",
+      "tenureSince": "2022/10 to present",
+      "previousPosition": "Secertary of the Central Political and Legal Affairs Commission",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E9%99%88%E4%B8%80%E6%96%B0/3914243",
+      "birthplaceProvince": "Zhejiang",
+      "birthplaceCity": "Taishun",
+      "birthplaceCoordinates": [
+        27.5567,
+        119.7176
+      ]
+    },
+    {
+      "position": "Minister of Civil Affairs",
+      "name": "Lu Zhiyuan",
+      "birthDate": "1964/08",
+      "birthplace": "Shaanxi, Suide",
+      "tenureSince": "2023/12 to present",
+      "previousPosition": "Deputy Party Secretary of Shandong",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E9%99%86%E6%B2%BB%E5%8E%9F?fromModule=lemma_search-box",
+      "birthplaceProvince": "Shaanxi",
+      "birthplaceCity": "Suide",
+      "birthplaceCoordinates": [
+        37.508,
+        110.2636
+      ]
+    },
+    {
+      "position": "Minister of Justice",
+      "name": "He Rong",
+      "birthDate": "1962/10",
+      "birthplace": "Shandong, Linyi",
+      "tenureSince": "2023/02 to present",
+      "previousPosition": "Vice President of the Supreme People's Court",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E8%B4%BA%E8%8D%A3/4208575",
+      "birthplaceProvince": "Shandong",
+      "birthplaceCity": "Linyi",
+      "birthplaceCoordinates": [
+        35.1041,
+        118.3563
+      ]
+    },
+    {
+      "position": "Minister of Finance",
+      "name": "Lan Fo'an",
+      "birthDate": "1962/06",
+      "birthplace": "Guangdong, Huidong",
+      "tenureSince": "2023/10 to present",
+      "previousPosition": "Party Secretary of Shanxi",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E8%93%9D%E4%BD%9B%E5%AE%89?fromModule=lemma_search-box",
+      "birthplaceProvince": "Guangdong",
+      "birthplaceCity": "Huidong",
+      "birthplaceCoordinates": [
+        22.9849,
+        114.7197
+      ]
+    },
+    {
+      "position": "Minister of Human Resources and Social Security",
+      "name": "Wang Xiaoping",
+      "birthDate": "1964/03",
+      "birthplace": "Hubei, Huanggang",
+      "tenureSince": "2022/10 to present",
+      "previousPosition": "Deputy Head of the Organization Department of the CCP",
+      "centralCommitteeMembership": "CCDI Member",
+      "link": "https://baike.baidu.com/item/%E7%8E%8B%E6%99%93%E8%90%8D/19239183",
+      "birthplaceProvince": "Hubei",
+      "birthplaceCity": "Huanggang",
+      "birthplaceCoordinates": [
+        30.4535,
+        114.8724
+      ]
+    },
+    {
+      "position": "Minister of  Natural Resources",
+      "name": "Guan Zhi'ou",
+      "birthDate": "1969/12",
+      "birthplace": "Liaoning, Shenyang",
+      "tenureSince": "2024/12 to present",
+      "previousPosition": "Director of the National Forestry and Grassland Administration",
+      "centralCommitteeMembership": "Alternate Member",
+      "link": "https://baike.baidu.com/item/%E5%85%B3%E5%BF%97%E9%B8%A5?fromModule=lemma_search-box",
+      "birthplaceProvince": "Liaoning",
+      "birthplaceCity": "Shenyang",
+      "birthplaceCoordinates": [
+        41.8057,
+        123.4328
+      ]
+    },
+    {
+      "position": "Minister of Ecological Environment",
+      "name": "Huang Runqiu",
+      "birthDate": "1963/08",
+      "birthplace": "Hunan, Changsha",
+      "tenureSince": "2020/04 to present",
+      "previousPosition": "Vice Minister of Ecological Environment",
+      "centralCommitteeMembership": "Non-CCP",
+      "link": "https://baike.baidu.com/item/%E9%BB%84%E6%B6%A6%E7%A7%8B/6881403",
+      "birthplaceProvince": "Hunan",
+      "birthplaceCity": "Changsha",
+      "birthplaceCoordinates": [
+        28.2282,
+        112.9388
+      ]
+    },
+    {
+      "position": "Minister of Housing and Urban-Rural Development",
+      "name": "Ni Hong",
+      "birthDate": "1962/10",
+      "birthplace": "Liaoning, Anshan",
+      "tenureSince": "2022/06 to present",
+      "previousPosition": "Vice Minister of Housing and Urban-Rural Development",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E5%80%AA%E8%99%B9/69870",
+      "birthplaceProvince": "Liaoning",
+      "birthplaceCity": "Anshan",
+      "birthplaceCoordinates": [
+        41.1087,
+        122.9945
+      ]
+    },
+    {
+      "position": "Minister of Transport",
+      "name": "Liu Wei",
+      "birthDate": "1965/06",
+      "birthplace": "Henan, Zhecheng",
+      "tenureSince": "2024/11 to present",
+      "previousPosition": "Deputy Party Secretary of Beijing",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E5%88%98%E4%BC%9F/3316823",
+      "birthplaceProvince": "Henan",
+      "birthplaceCity": "Zhecheng",
+      "birthplaceCoordinates": [
+        34.7466,
+        113.6254
+      ]
+    },
+    {
+      "position": "Minister of Water Resources",
+      "name": "Li Guoying",
+      "birthDate": "1963/12",
+      "birthplace": "Henan, Yuzhou",
+      "tenureSince": "2021/02 to present",
+      "previousPosition": "Governor of Anhui",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E6%9D%8E%E5%9B%BD%E8%8B%B1/5689825",
+      "birthplaceProvince": "Henan",
+      "birthplaceCity": "Yuzhou",
+      "birthplaceCoordinates": [
+        34.7466,
+        113.6254
+      ]
+    },
+    {
+      "position": "Minister of Agriculture and Rural Affairs",
+      "name": "Han Jun",
+      "birthDate": "1963/12",
+      "birthplace": "Shandong, Gaoqing",
+      "tenureSince": "2024/09 to present",
+      "previousPosition": "Party Secretary of Anhui",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E9%9F%A9%E4%BF%8A/41662",
+      "birthplaceProvince": "Shandong",
+      "birthplaceCity": "Gaoqing",
+      "birthplaceCoordinates": [
+        36.6681,
+        117.0207
+      ]
+    },
+    {
+      "position": "Minister of Commerce",
+      "name": "Wang Wentao",
+      "birthDate": "1964/05",
+      "birthplace": "Jiangsu, Nantong",
+      "tenureSince": "2020/12 to present",
+      "previousPosition": "Governor of Heilongjiang",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E7%8E%8B%E6%96%87%E6%B6%9B/7263",
+      "birthplaceProvince": "Jiangsu",
+      "birthplaceCity": "Nantong",
+      "birthplaceCoordinates": [
+        31.9809,
+        120.8944
+      ]
+    },
+    {
+      "position": "Minister of Culture and Tourism",
+      "name": "Sun Yeli",
+      "birthDate": "1964/12",
+      "birthplace": "Shandong, Anqiu",
+      "tenureSince": "2023/12 to present",
+      "previousPosition": "Director of State Council Information Office",
+      "centralCommitteeMembership": "None",
+      "link": "https://baike.baidu.com/item/%E5%AD%99%E4%B8%9A%E7%A4%BC/1881723",
+      "birthplaceProvince": "Shandong",
+      "birthplaceCity": "Anqiu",
+      "birthplaceCoordinates": [
+        36.6681,
+        117.0207
+      ]
+    },
+    {
+      "position": "Minister of the National Health Commission",
+      "name": "Lei Haichao",
+      "birthDate": "1968/04",
+      "birthplace": "Shandong, Dezhou",
+      "tenureSince": "2024/06 to present",
+      "previousPosition": "Vice Minister of the National Health Commission",
+      "centralCommitteeMembership": "None",
+      "link": "https://baike.baidu.com/item/%E9%9B%B7%E6%B5%B7%E6%BD%AE?fromModule=lemma_search-box",
+      "birthplaceProvince": "Shandong",
+      "birthplaceCity": "Dezhou",
+      "birthplaceCoordinates": [
+        37.4355,
+        116.3594
+      ]
+    },
+    {
+      "position": "Minister of Veterans Affairs",
+      "name": "Pei Jinjia",
+      "birthDate": "1963/08",
+      "birthplace": "Fujian, Quanzhou",
+      "tenureSince": "2022/06 to present",
+      "previousPosition": "Deputy Director of the Taiwan Affairs Office",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E8%A3%B4%E9%87%91%E4%BD%B3?fromModule=lemma_search-box",
+      "birthplaceProvince": "Fujian",
+      "birthplaceCity": "Quanzhou",
+      "birthplaceCoordinates": [
+        24.8739,
+        118.6758
+      ]
+    },
+    {
+      "position": "Minister of Emergency Management",
+      "name": "Wang Xiangxi",
+      "birthDate": "1962/08",
+      "birthplace": "Hubei, Xiantao",
+      "tenureSince": "2022/09 to present",
+      "previousPosition": "Chairperson of the CHN Energy Investment Group",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E7%8E%8B%E7%A5%A5%E5%96%9C/10890355",
+      "birthplaceProvince": "Hubei",
+      "birthplaceCity": "Xiantao",
+      "birthplaceCoordinates": [
+        30.3708,
+        113.4432
+      ]
+    },
+    {
+      "position": "Governor of the People's Bank of China",
+      "name": "Pan Gongsheng",
+      "birthDate": "1963/07",
+      "birthplace": "Anhui, Anqing",
+      "tenureSince": "2023/07 to present",
+      "previousPosition": "Deputy Governor of the People's Bank of China",
+      "centralCommitteeMembership": "None",
+      "link": "https://baike.baidu.com/item/%E6%BD%98%E5%8A%9F%E8%83%9C?fromModule=lemma_search-box",
+      "birthplaceProvince": "Anhui",
+      "birthplaceCity": "Anqing",
+      "birthplaceCoordinates": [
+        30.5255,
+        117.0436
+      ]
+    },
+    {
+      "position": "Chief Auditor of the National Audit Office of China",
+      "name": "Hou Kai",
+      "birthDate": "1962/04",
+      "birthplace": "Liaoning, Shenyang",
+      "tenureSince": "2020/06 to present",
+      "previousPosition": "Member of the National Supervisory Commission",
+      "centralCommitteeMembership": "Full Member",
+      "link": "https://baike.baidu.com/item/%E4%BE%AF%E5%87%AF/2431616",
+      "birthplaceProvince": "Liaoning",
+      "birthplaceCity": "Shenyang",
+      "birthplaceCoordinates": [
+        41.8057,
+        123.4328
+      ]
+    }
+  ]
+}
